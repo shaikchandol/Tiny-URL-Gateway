@@ -473,7 +473,7 @@ export function ArchitectureDiagram() {
                 pattern="🩺"
                 title="Health Check Pattern"
                 desc="Each service exposes /healthz and /readyz endpoints. AKS liveness/readiness probes use them. Checks SQL, Redis, and Service Bus connectivity."
-                dotnet="IHealthCheck · AddSqlServer() · AddRedis() · MapHealthChecks(\"/healthz\")"
+                dotnet={'IHealthCheck · AddSqlServer() · AddRedis() · MapHealthChecks("/healthz")'}
               />
             </div>
 
